@@ -1,0 +1,9 @@
+playwright==1.65.3
+pytest==9.2.0
+pytest-playwright==0.10.0
+pytest-xdist==3.8.0
+pytest-rerunfailures
+allure-pytest==2.16.2
+pydantic==2.14.4
+requests==2.34.2
+ruff
