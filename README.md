@@ -18,7 +18,7 @@ A test automation framework for an e-commerce product, covering **UI** and **RES
 | Test runner | pytest, pytest-xdist (parallel runs), pytest-rerunfailures |
 | UI automation | Playwright, Page Object Model |
 | API testing | requests, **Pydantic** response contract validation |
-| Reporting | Allure (steps, request/response logs, screenshots on failure) |
+| Reporting | Allure: Epic → Feature → Story (`[METHOD] /endpoint`), severity, tags, curl + request/response + HTTP log for every call, screenshots |
 | CI/CD | GitHub Actions: lint → API + UI tests (Chromium & Firefox) → Allure report on GitHub Pages |
 | Environment | Docker (official Playwright image) |
 | Code quality | ruff |
@@ -58,7 +58,7 @@ def test_full_checkout(inventory_page):
     expect(checkout.complete_header).to_have_text("Thank you for your order!")
 ```
 
-**Debugging-friendly reports.** Every API call is logged into Allure with request and response. Failed UI tests get a full-page screenshot and a Playwright trace.
+**Informative Allure report.** Tests are grouped as *Epic → Feature → Story*, and for the API the story is the endpoint (`API → Products → [GET] /products/{id}`), so the report reads like an API map. Every test has a severity, tags and a one-line description. Every HTTP call is a step with a ready-to-run **curl**, request/response headers and bodies (passwords and tokens masked), plus an HTTP log. UI tests attach the final screen; failed ones get a full-page screenshot and a Playwright trace.
 
 ## Project structure
 

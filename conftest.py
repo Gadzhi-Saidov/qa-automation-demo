@@ -33,15 +33,15 @@ def inventory_page(login_page) -> InventoryPage:
 
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
-    """Attach a screenshot to the Allure report when a UI test fails."""
+    """Attach the final screen of every UI test to Allure (a full-page screenshot if it failed)."""
     outcome = yield
     report = outcome.get_result()
-    if report.when == "call" and report.failed:
+    if report.when == "call":
         page = item.funcargs.get("page")
         if page is not None and not page.is_closed():
             allure.attach(
-                page.screenshot(full_page=True),
-                name="screenshot on failure",
+                page.screenshot(full_page=report.failed),
+                name="screenshot on failure" if report.failed else "final screen",
                 attachment_type=allure.attachment_type.PNG,
             )
 
