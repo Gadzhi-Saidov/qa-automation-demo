@@ -1,0 +1,1 @@
+curl -X GET https://dummyjson.com/auth/me -H 'Content-Type: application/json' -H 'Authorization: Bearer ***'

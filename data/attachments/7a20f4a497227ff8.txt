@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/products?limit=5&skip=10' -H 'Content-Type: application/json'

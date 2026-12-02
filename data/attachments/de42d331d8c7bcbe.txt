@@ -1,2 +1,0 @@
-GET https://dummyjson.com/products?limit=20&skip=50
-

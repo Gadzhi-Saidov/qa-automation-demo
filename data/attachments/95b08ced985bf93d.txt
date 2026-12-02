@@ -1,0 +1,1 @@
+curl -X POST https://dummyjson.com/carts/add -H 'Content-Type: application/json' -d '{"userId": 1, "products": [{"id": 5, "quantity": 3}]}'

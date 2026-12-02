@@ -1,3 +1,0 @@
-POST https://dummyjson.com/auth/login
-
-{"username": "no_such_user_123", "password": "whatever"}

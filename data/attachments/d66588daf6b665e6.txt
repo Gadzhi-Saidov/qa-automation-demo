@@ -1,0 +1,1 @@
+INFO     api: HTTP Request: GET https://dummyjson.com/products?limit=10&skip=0 "200 OK" (191 ms)

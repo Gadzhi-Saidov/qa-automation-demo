@@ -1,0 +1,8 @@
+POST https://dummyjson.com/auth/login
+
+User-Agent: python-requests/2.34.2
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Type: application/json
+Content-Length: 56

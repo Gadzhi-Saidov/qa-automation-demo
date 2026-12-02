@@ -1,5 +1,0 @@
-404 (0.10s)
-
-{
-  "message": "Product with id '0' not found"
-}
