@@ -1,0 +1,3 @@
+POST https://dummyjson.com/carts/add
+
+{"userId": 1, "products": [{"id": 5, "quantity": 3}]}

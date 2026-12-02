@@ -1,0 +1,22 @@
+201 (0.42s)
+
+{
+  "id": 209,
+  "products": [
+    {
+      "id": 5,
+      "title": "Red Nail Polish",
+      "price": 8.99,
+      "quantity": 3,
+      "total": 26.97,
+      "discountPercentage": 11.44,
+      "discountedPrice": 24,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+    }
+  ],
+  "total": 26.97,
+  "discountedTotal": 24,
+  "userId": 1,
+  "totalProducts": 1,
+  "totalQuantity": 3
+}
