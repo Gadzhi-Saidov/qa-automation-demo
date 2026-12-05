@@ -1,0 +1,2 @@
+INFO     api: HTTP Request: POST https://dummyjson.com/auth/login "200 OK" (35 ms)
+INFO     api: HTTP Request: GET https://dummyjson.com/auth/me "200 OK" (41 ms)
