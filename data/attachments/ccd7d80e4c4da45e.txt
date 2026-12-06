@@ -1,0 +1,2 @@
+INFO     api: HTTP Request: POST https://dummyjson.com/carts/add "201 Created" (269 ms)
+INFO     api: HTTP Request: GET https://dummyjson.com/products/5 "200 OK" (184 ms)

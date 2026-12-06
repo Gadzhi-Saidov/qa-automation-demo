@@ -1,0 +1,1 @@
+INFO     api: HTTP Request: GET https://dummyjson.com/auth/me "401 Unauthorized" (307 ms)
