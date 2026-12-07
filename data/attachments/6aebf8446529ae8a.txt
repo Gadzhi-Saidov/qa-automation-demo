@@ -1,0 +1,24 @@
+401 Unauthorized (180 ms)
+
+Date: Mon, 07 Dec 2026 12:49:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 38
+Connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"26-TtDLQtfPAa5hR/eRnAb5xDEDYiA"
+Set-Cookie: accessToken=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT, refreshToken=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 97
+x-ratelimit-reset: 1796647794
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=NYjfoK0rJWZakUlBcZAEsnVQEqLdQQFKwJJRJ6uih%2BfEAuTJveyr5tBtIuwjlbTw0GmL%2F0o0M716xe8pSf7QaG23jOjcUGc1s7nnNnAtpsIOug8E%2F2w1CNV1KhJFPAr0"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a663a719ec6c28fe-MSP
