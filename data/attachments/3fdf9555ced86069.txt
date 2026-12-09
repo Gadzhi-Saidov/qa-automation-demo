@@ -1,0 +1,25 @@
+200 OK (288 ms)
+
+Date: Wed, 09 Dec 2026 16:03:07 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"3a2-eBoLD3DjE/HVoDAks3XV1L/pbjA"
+Set-Cookie: accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY4MzIxODcsImV4cCI6MTc5NjgzNTc4N30.EUYYoXBFmkpODUoONrx3V5uE6rZI-6pp-oc4DfR-ssU; Max-Age=3600; Path=/; Expires=Wed, 09 Dec 2026 17:03:07 GMT; HttpOnly; Secure, refreshToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY4MzIxODcsImV4cCI6MTc5OTQyNDE4N30.RYY-2nY-m90eKdKLP_Lxwj5Gk-eZ6o3j4OAX9CjpgWY; Max-Age=3600; Path=/; Expires=Wed, 09 Dec 2026 17:03:07 GMT; HttpOnly; Secure
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1796832189
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cyHN5Gmykwnyf%2BR6hYBYjDLBNUt%2B4Wl%2Fb1IR5j%2Bz4IK9pHDTef3VMFx6RHeB2bk0DkLq7214XAug3NaMUz3gM8hsu%2FGD5D5TVRLeMBTE6Nz1DdAhGoAj%2Fp9E%2FlqMUCxD"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a6753cf05e213abf-DFW

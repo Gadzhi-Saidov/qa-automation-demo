@@ -1,0 +1,1 @@
+INFO     api: HTTP Request: GET https://dummyjson.com/products/search?q=zzzxxqq-no-such-product "200 OK" (186 ms)
