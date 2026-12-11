@@ -1,1 +1,0 @@
-INFO     api: HTTP Request: POST https://dummyjson.com/carts/add "201 Created" (194 ms)
