@@ -1,0 +1,24 @@
+401 Unauthorized (216 ms)
+
+Date: Wed, 16 Dec 2026 14:00:52 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 38
+Connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"26-TtDLQtfPAa5hR/eRnAb5xDEDYiA"
+Set-Cookie: accessToken=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT, refreshToken=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1797429663
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qtrMCvKJX9EOZQmz3O9w6AE0LnKBh681f3gC4GGUaDJcOl4m9F3FrEcHX4RC5%2Bo6lUPwM4zJu4DHCPolueddzwR09JLaQ%2BFZHaWxxRUP6tcLF4XsHtS5rZYFv0DbZASS"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6ae3781592c5369-PIT
