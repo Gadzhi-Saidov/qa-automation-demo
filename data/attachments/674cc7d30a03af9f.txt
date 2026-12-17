@@ -1,0 +1,23 @@
+201 Created (48 ms)
+
+Date: Thu, 17 Dec 2026 09:22:52 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 594
+Connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"252-ltlYQTSDWPBBKy5HmrCukkTFvaw"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1797499376
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=a%2BfRB6AR7lMN%2FdvCelj2IGn%2Bg0HcX10pk66BAZO6%2BYb%2FQebKqeJeQgK8gF8DC1T1ShWQMYLwUo6Y0yj4z3JGS4VGQJhETaLJrtME5xMifZNfOdIrHCrTD%2F9PAXRcbSiW"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6b4dda4bb3b3baa-ATL
